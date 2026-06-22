@@ -3,298 +3,259 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Student Portfolio</title>
+<title>Deepika Sri B.N | Portfolio</title>
 
 <style>
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, sans-serif;
+    font-family:'Segoe UI',sans-serif;
 }
 
 body{
-    background:#f2f4f8;
-    padding:20px;
+    background:#f4f7fc;
+    color:#333;
 }
 
-
-.container{
-    max-width:1200px;
-    margin:auto;
-    background:#fff;
-    border-radius:20px;
-    overflow:hidden;
-    display:flex;
-    box-shadow:0 0 15px rgba(0,0,0,0.15);
-}
-
-/* LEFT SIDE */
-
-.left{
-    width:35%;
-    background:#03265a;
+header{
+    background:linear-gradient(135deg,#002b6b,#0056b3);
     color:white;
-    padding:25px;
-}
-
-.profile{
     text-align:center;
-    margin-bottom:25px;
+    padding:60px 20px;
 }
 
-.profile img{
-    width:250px;
-    height:250px;
+header img{
+    width:180px;
+    height:180px;
     border-radius:50%;
     border:5px solid white;
     object-fit:cover;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
 }
 
 .section{
-    margin-bottom:30px;
+    background:white;
+    margin-bottom:25px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
 }
 
 .section h2{
-    border-bottom:2px solid white;
-    padding-bottom:8px;
+    color:#002b6b;
     margin-bottom:15px;
+    border-bottom:3px solid #0056b3;
+    padding-bottom:8px;
 }
 
-.section h3{
-    color:#4db5ff;
-    margin-top:15px;
-    margin-bottom:10px;
-}
-
-.section p{
-    line-height:1.8;
-}
-
-.section ul{
+ul{
     padding-left:20px;
 }
 
-.section li{
-    margin:8px 0;
+li{
+    margin-bottom:8px;
 }
 
-/* RIGHT SIDE */
-
-.right{
-    width:65%;
-    padding:30px;
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
 }
 
-.header h1{
-    font-size:55px;
-    color:#03265a;
+.skill-box{
+    background:#eef4ff;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+    font-weight:bold;
 }
 
-.header h3{
-    margin-top:10px;
-    color:#1f4ea0;
-}
-
-.college{
-    background:#03265a;
+footer{
+    background:#002b6b;
     color:white;
-    padding:12px;
-    border-radius:30px;
-    margin-top:15px;
-}
-
-.card{
-    background:#f7f9fc;
+    text-align:center;
     padding:20px;
-    margin-top:25px;
-    border-radius:15px;
-}
-
-.card h2{
-    color:#03265a;
-    border-bottom:2px solid #03265a;
-    padding-bottom:8px;
-    margin-bottom:15px;
-}
-
-.card h3{
-    color:#1f4ea0;
-    margin-bottom:10px;
-}
-
-.card p{
-    line-height:1.8;
+    margin-top:20px;
 }
 
 .contact p{
     margin:10px 0;
 }
-
-.footer{
-    text-align:center;
-    margin-top:20px;
-    font-size:28px;
-    color:#03265a;
-    font-style:italic;
-}
-
-/* RESPONSIVE */
-
-@media(max-width:900px){
-
-.container{
-    flex-direction:column;
-}
-
-.left,
-.right{
-    width:100%;
-}
-
-.header h1{
-    font-size:35px;
-}
-
-.profile img{
-    width:180px;
-    height:180px;
-}
-}
 </style>
-
 </head>
 <body>
 
+<header>
+
+    <!-- Replace with your image -->
+    <img src="profile.jpg" alt="Deepika Sri">
+
+    <h1>DEEPIKA SRI B.N</h1>
+
+    <p>B.Sc. Computer Science (Artificial Intelligence & Data Science)</p>
+
+    <p>VET Institution of Arts and Science Co-Education College</p>
+
+</header>
+
 <div class="container">
 
-    <!-- LEFT SECTION -->
-    <div class="left">
+    <div class="section">
+        <h2>About Me</h2>
 
-        <div class="profile">
-            <img src="WhatsApp Image 2026-06-20 at 7.17.55 PM.jpeg" alt="Profile Photo">
-        </div>
+        <p>
+            I am currently pursuing my second year of B.Sc. Computer Science
+            with specialization in Artificial Intelligence and Data Science
+            at VET Institution of Arts and Science Co-Education College.
+            I am passionate about software development, web technologies,
+            and artificial intelligence. I enjoy building innovative projects,
+            learning new programming languages, and improving my technical
+            skills through practical experience.
+        </p>
 
-        <div class="section">
-            <h2>ABOUT ME</h2>
-            <p>
-                I am currently pursuing my 2nd year of B.Sc Computer Science
-                (Artificial Intelligence & Data Science) at VET Institution
-                of Arts and Science Co-Education College. I am passionate
-                about coding, web development and Artificial Intelligence.
-            </p>
-        </div>
+        <br>
 
-        <div class="section">
-            <h2>SKILLS</h2>
-
-            <h3>Programming Languages</h3>
-            <ul>
-                <li>Python</li>
-                <li>JavaScript</li>
-            </ul>
-
-            <h3>Web Technologies</h3>
-            <ul>
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>JavaScript</li>
-            </ul>
-
-            <h3>Currently Learning</h3>
-            <ul>
-                <li>MERN Stack</li>
-                <li>Artificial Intelligence</li>
-            </ul>
-        </div>
-
+        <p>
+            My goal is to become a skilled software developer and contribute
+            to real-world applications that create positive impact. I am
+            enthusiastic about exploring emerging technologies and continuously
+            expanding my knowledge in programming, AI, and full-stack
+            development.
+        </p>
     </div>
 
-    <!-- RIGHT SECTION -->
-    <div class="right">
+    <div class="section">
+        <h2>Education</h2>
 
-        <div class="header">
-            <h1>DEEPIKA SRI B.N</h1>
-            <h3>B.Sc Computer Science (Artificial Intelligence & Data Science)</h3>
+        <h3>B.Sc. Computer Science (AI & DS)</h3>
 
-            <div class="college">
-                VET Institution of Arts and Science Co-Education College
-            </div>
+        <p>
+            VET Institution of Arts and Science Co-Education College
+        </p>
+
+        <p>Currently Pursuing – 2nd Year</p>
+
+        <p>
+            Specialization in Artificial Intelligence and Data Science
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <div class="skill-box">Python</div>
+            <div class="skill-box">HTML5</div>
+            <div class="skill-box">CSS3</div>
+            <div class="skill-box">JavaScript</div>
+            <div class="skill-box">Responsive Web Design</div>
+            <div class="skill-box">Git & GitHub</div>
         </div>
+    </div>
 
-        <div class="card">
-            <h2>EDUCATION</h2>
+    <div class="section">
+        <h2>Currently Learning</h2>
 
-            <h3>Bachelor of Science in Computer Science (AI & DS)</h3>
+        <ul>
+            <li>MERN Stack Development</li>
+            <li>MongoDB</li>
+            <li>Express.js</li>
+            <li>React.js</li>
+            <li>Node.js</li>
+            <li>Artificial Intelligence Technologies</li>
+            <li>Data Science Concepts</li>
+        </ul>
+    </div>
 
-            <p>
-                VET Institution of Arts and Science Co-Education College
-            </p>
+    <div class="section">
+        <h2>Certifications & Achievements</h2>
 
-            <p>📅 Currently Pursuing 2nd Year</p>
+        <ul>
+            <li>
+                Successfully completed Front-End Web Development training
+                covering HTML, CSS, JavaScript, and Responsive Design.
+            </li>
 
-            <p>
-                ⭐ Specialization: Artificial Intelligence &
-                Data Science
-            </p>
-        </div>
+            <li>
+                Participated in an International Paper Presentation Conference
+                and presented academic research work.
+            </li>
 
-        <div class="card">
-            <h2>CERTIFICATIONS</h2>
+            <li>
+                Developed academic mini-projects related to web development
+                and programming.
+            </li>
+        </ul>
+    </div>
 
-            <h3>Front-End Web Development</h3>
+    <div class="section">
+        <h2>Projects</h2>
 
-            <p>
-                Successfully completed a Front-End Web Development
-                course gaining knowledge in HTML, CSS, JavaScript
-                and responsive web design.
-            </p>
+        <h3>NutriTalk – Nutrition Consultation Platform</h3>
 
-            <br>
+        <p>
+            A web application designed to connect users with nutritionists.
+            The system allows users to submit consultation requests, view
+            nutritionist profiles, and receive personalized guidance.
+        </p>
 
-            <h3>International Paper Presentation Conference</h3>
+        <br>
 
-            <p>
-                Participated in an International Paper Presentation
-                Conference and presented academic research work.
-            </p>
-        </div>
+        <h3>Personal Portfolio Website</h3>
 
-        <div class="card">
-            <h2>CAREER OBJECTIVE</h2>
+        <p>
+            Developed a responsive personal portfolio website using HTML,
+            CSS, and JavaScript to showcase educational background,
+            technical skills, certifications, and projects.
+        </p>
+    </div>
 
-            <p>
-                To obtain opportunities that allow me to apply my
-                programming and problem-solving skills while
-                continuously learning new technologies in the fields
-                of Artificial Intelligence, Data Science and
-                Full-Stack Development.
-            </p>
-        </div>
+    <div class="section">
+        <h2>Career Objective</h2>
 
-        <div class="card contact">
-            <h2>CONTACT DETAILS</h2>
+        <p>
+            Seeking opportunities to apply my technical and analytical
+            skills in software development, Artificial Intelligence,
+            and Data Science. I aim to contribute effectively to
+            innovative projects while continuously learning and
+            growing as a technology professional.
+        </p>
+    </div>
 
-            <p>📧 deepikasrib.n@gmail.com</p>
+    <div class="section contact">
+        <h2>Contact Information</h2>
 
-            <p>🔗 linkedin.com/in/deepikasri</p>
+        <p><strong>Email:</strong> deepikasrib.n@gmail.com</p>
 
-            <p>💻 github.com/deepikasri-31</p>
-        </div>
+        <p><strong>Phone:</strong> 8825451981</p>
 
-        <div class="footer">
-            "Code. Learn. Innovate. Repeat."
-        </div>
+        <p><strong>LinkedIn:</strong> linkedin.com/in/deepikasri</p>
 
+        <p><strong>GitHub:</strong> github.com/deepikasri-31</p>
     </div>
 
 </div>
 
-<script>
-document.addEventListener("DOMContentLoaded", function(){
-    console.log("Portfolio Loaded Successfully");
-});
-</script>
+<footer>
+    <h3>Code • Learn • Innovate • Repeat</h3>
+</footer>
 
 </body>
 </html>
